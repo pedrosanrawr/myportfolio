@@ -1,0 +1,16 @@
+.hero {
+  padding: 3rem 0;
+}
+
+.hero__content {
+  max-width: 48rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.hero__eyebrow {
+  margin: 0;
+  color: #9db0d8;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}

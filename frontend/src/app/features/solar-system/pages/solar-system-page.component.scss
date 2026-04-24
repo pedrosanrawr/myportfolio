@@ -1,0 +1,16 @@
+.solar-page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.solar-page__header,
+.solar-page__details {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 900px) {
+  .solar-page__details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

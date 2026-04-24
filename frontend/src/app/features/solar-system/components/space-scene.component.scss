@@ -1,0 +1,10 @@
+.space-scene {
+  min-height: 24rem;
+  display: grid;
+  place-items: center;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(220, 233, 255, 0.18);
+  background:
+    radial-gradient(circle at center, rgba(255, 126, 95, 0.18), transparent 20%),
+    #04101f;
+}

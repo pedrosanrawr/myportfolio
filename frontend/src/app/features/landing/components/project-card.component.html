@@ -1,0 +1,9 @@
+<article class="project-card">
+  <h3>{{ project().name }}</h3>
+  <p>{{ project().summary }}</p>
+  <ul>
+    @for (item of project().stack; track item) {
+      <li>{{ item }}</li>
+    }
+  </ul>
+</article>

@@ -1,0 +1,14 @@
+<div class="solar-page">
+  <header class="solar-page__header">
+    <h1>Solar System</h1>
+    <app-space-hud />
+  </header>
+
+  <app-space-scene />
+  <app-random-bubble-overlay />
+
+  <div class="solar-page__details">
+    <app-message-composer />
+    <app-celestial-info-card [message]="store.selectedMessage()" />
+  </div>
+</div>

@@ -1,0 +1,9 @@
+<aside class="info-card">
+  @if (message(); as item) {
+    <h2>{{ item.authorName }}</h2>
+    <p>{{ item.message }}</p>
+    <small>{{ item.celestialType }} • {{ item.orbitGroup }}</small>
+  } @else {
+    <p>Select a celestial body to inspect its message.</p>
+  }
+</aside>

@@ -1,0 +1,17 @@
+.section {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.section__cards {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+}
+
+article {
+  min-height: 10rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: rgba(9, 17, 31, 0.8);
+}

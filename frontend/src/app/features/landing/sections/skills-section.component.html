@@ -1,0 +1,16 @@
+<section class="section">
+  <app-section-heading eyebrow="Stack" title="Skills" />
+
+  <div class="section__groups">
+    @for (group of groups; track group.title) {
+      <article class="group">
+        <h3>{{ group.title }}</h3>
+        <div class="group__chips">
+          @for (item of group.items; track item) {
+            <app-skill-chip [label]="item" />
+          }
+        </div>
+      </article>
+    }
+  </div>
+</section>
